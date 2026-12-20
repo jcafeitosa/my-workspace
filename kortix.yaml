@@ -1,6 +1,5 @@
-name: my-workspace
 agents:
-  - name: default
-    model: auto
-    tools: ["*"]
-    permissions: ["*"]
+  default:
+    title: Default
+    description: The default agent for this workspace.
+    primary: true
